@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UKS SMK Kesehatan Letris Indonesia 2</title>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Bar / Header Sekolah -->
+    <div class="top-bar">
+        <div class="top-bar-container">
+            <span>Jl. Siliwangi No.55, Pamulang, Tangerang Selatan</span>
+            <span> (021) 2944-6273 |  smkkesehatanletris2@gmail.com</span>
+        </div>
+    </div>
+
+    <!-- Navbar Utama -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">
+                <div class="brand-logo">LETRIS</div>
+                <div class="brand-text">
+                    <span class="school-name">UKS LETRIS 2</span>
+                    <span class="school-sub">SMK Kesehatan Letris Indonesia 2</span>
+                </div>
+            </a>
+            
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#profil">Profil UKS</a></li>
+                <li><a href="#layanan">Layanan & Fasilitas</a></li>
+                <li><a href="#p3k">Panduan P3K</a></li>
+                <li><a href="#jadwal" class="nav-btn">Cek Piket</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section ala Letris -->
+    <header id="beranda" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge-letris">Dare To Change | Generasi Sehat & Unggul</span>
+            <h1>Unit Kesehatan Sekolah (UKS)<br>SMK Kesehatan Letris Indonesia 2</h1>
+            <p>Pusat pelayanan kesehatan terpadu, penanganan darurat, serta pembinaan Pola Hidup Bersih dan Sehat (PHBS) bagi seluruh civitas akademika.</p>
+            <div class="hero-buttons">
+                <a href="#jadwal" class="btn btn-primary">Cek Status Piket Hari Ini</a>
+                <a href="#p3k" class="btn btn-secondary">Panduan Darurat P3K</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="main-container">
+
+        <!-- Profil Singkat -->
+        <section id="profil" class="section-card">
+            <div class="section-header">
+                <span class="sub-heading">Tentang Kami</span>
+                <h2>Garda Terdepan Kesehatan Warga Sekolah</h2>
+            </div>
+            <p class="lead-text">
+                UKS SMK Kesehatan Letris Indonesia 2 dikelola secara profesional dengan dukungan tenaga medis sekolah serta kolaborasi aktif bersama siswa/i program keahlian kesehatan (Keperawatan & Farmasi) serta anggota PMR. Kami berkomitmen menciptakan lingkungan belajar yang aman, sehat, dan kondusif.
+            </p>
+        </section>
+
+        <!-- Layanan Utama (Grid) -->
+        <section id="layanan" class="section-card">
+            <div class="section-header">
+                <span class="sub-heading">Fasilitas & Layanan</span>
+                <h2>Layanan Utama UKS Letris 2</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-box">
+                    <div class="service-icon"></div>
+                    <h3>Pemeriksaan Tanda Vital</h3>
+                    <p>Pengecekan tekanan darah (tensi), suhu tubuh, cek kadar oksigen, serta pemantauan berat dan tinggi badan.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon"></div>
+                    <h3>Penanganan P3K</h3>
+                    <p>Pertolongan pertama secara cepat dan tepat untuk luka ringan, memar, pusing, pingsan, maupun cedera olahraga.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon"></div>
+                    <h3>Penyediaan Obat Standar</h3>
+                    <p>Distribusi obat-obatan ringan yang aman sesuai resep dan pengawasan tenaga medis berstandar operasional UKS.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon"></div>
+                    <h3>Konsultasi & Rujukan</h3>
+                    <p>Pendampingan kesehatan remaja, edukasi gizi seimbang, pencegahan penyakit, serta koordinasi rujukan ke faskes terdekat.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fitur Interaktif: Panduan P3K Cepat -->
+        <section id="p3k" class="section-card">
+            <div class="section-header">
+                <span class="sub-heading">Simulasi & Edukasi</span>
+                <h2>Panduan Penanganan Pertama (P3K)</h2>
+                <p>Pilih keluhan di bawah untuk melihat instruksi penanganan awal di lingkungan sekolah.</p>
+            </div>
+
+            <div class="p3k-wrapper">
+                <div class="p3k-tabs">
+                    <button class="tab-btn active" data-target="pusing">😵 Pusing / Lemas</button>
+                    <button class="tab-btn" data-target="mimisan"> Mimisan</button>
+                    <button class="tab-btn" data-target="luka"> Luka Gores / Lecet</button>
+                    <button class="tab-btn" data-target="maag"> Nyeri Lambung</button>
+                </div>
+                <div class="p3k-display" id="p3kContent">
+                    <h4>Langkah Penanganan Pusing / Lemas:</h4>
+                    <ol>
+                        <li>Bawa siswa ke ruang UKS yang sejuk dan baringkan dengan posisi kaki sedikit ditinggikan.</li>
+                        <li>Longgarkan dasi, kancing atas, atau ikat pinggang agar sirkulasi udara lancar.</li>
+                        <li>Berikan air hangat atau teh manis hangat jika sudah sadar penuh.</li>
+                        <li>Tanyakan riwayat sarapan atau waktu istirahat siswa tersebut.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jadwal & Cek Status Piket -->
+        <section id="jadwal" class="section-card highlight-card">
+            <div class="jadwal-grid">
+                <div class="jadwal-info">
+                    <span class="sub-heading">Informasi Operasional</span>
+                    <h2>Jadwal & Lokasi UKS</h2>
+                    <ul class="schedule-list">
+                        <li><strong>Hari Operasional:</strong> Senin s.d. Jumat</li>
+                        <li><strong>Jam Layanan:</strong> 07.30  15.00 WIB</li>
+                        <li><strong>Lokasi:</strong> Ruang UKS Lantai 1, Gedung Utama SMK Letris 2</li>
+                        <li><strong>Kontak Sekolah:</strong> (021) 2944-6273</li>
+                    </ul>
+                </div>
+
+                <div class="status-checker-box">
+                    <h3>Cek Petugas Piket Real-Time</h3>
+                    <p>Sistem otomatis mengecek ketersediaan petugas berdasarkan hari dan jam perangkat Anda.</p>
+                    <button id="btnCekPiket" class="btn btn-accent">Periksa Status & Petugas Jaga</button>
+                    <div id="hasilPiket" class="status-alert hidden"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Sekolah -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>UKS SMK Kesehatan Letris Indonesia 2</h3>
+                <p>Bagian dari Yayasan Leo Sutrisno. Berkomitmen melahirkan tenaga kesehatan profesional sekaligus menjaga kesehatan seluruh warga sekolah.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Tautan Cepat</h3>
+                <ul>
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#profil">Profil Sekolah</a></li>
+                    <li><a href="#layanan">Layanan UKS</a></li>
+                    <li><a href="#jadwal">Kontak & Lokasi</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Legalitas</h3>
+                <p>NPSN: 69894178<br>Ujian Praktik Mata Pelajaran Informatika Tahun 2026</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy: 2026 UKS SMK Kesehatan Letris Indonesia 2. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
